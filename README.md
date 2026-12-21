@@ -4,6 +4,12 @@ PrismoCade is a point-and-click retro arcade set in Prismo City, designed to ope
 
 **Status:** Private development preview. The arcade and a local Home module bridge are implemented in development. This public repository is the project landing page while the first public beta is prepared.
 
+## Preview
+
+Captured from the PrismoCade development preview using an empty, isolated profile. Rooftop Run is one of eight original cabinet games.
+
+![PrismoCade Rooftop Run cabinet with the original platform game](docs/screenshots/overview.png)
+
 ## Inside the arcade
 
 - Eight original cabinet games, including two-player racing with optional gamepad controls.
