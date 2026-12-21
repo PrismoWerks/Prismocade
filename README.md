@@ -6,9 +6,23 @@ PrismoCade is a point-and-click retro arcade set in Prismo City, designed to ope
 
 ## Preview
 
-Captured from the PrismoCade development preview using an empty, isolated profile. Rooftop Run is one of eight original cabinet games.
+Captured from the PrismoCade development preview using an empty, isolated profile. Rooftop Run is one of eight original cabinet games. The gallery also shows the cabinet row, graphing calculator, fictional CRT workstation and channel guide. External media availability is provider-dependent.
 
 ![PrismoCade Rooftop Run cabinet with the original platform game](docs/screenshots/overview.png)
+
+### More screenshots
+
+Select an image to view it at full size.
+
+| Alley Circuit two-player racing | Retro CRT workstation with fictional chat |
+| --- | --- |
+| [![Alley Circuit two-player racing](docs/screenshots/alley-circuit.png)](docs/screenshots/alley-circuit.png) | [![Retro CRT workstation with fictional chat](docs/screenshots/retro-computer.png)](docs/screenshots/retro-computer.png) |
+| **Graphing calculator plotting a parabola** | **TV guide channel browser** |
+| [![Graphing calculator plotting a parabola](docs/screenshots/graphing-calculator.png)](docs/screenshots/graphing-calculator.png) | [![TV guide channel browser](docs/screenshots/tv-guide.png)](docs/screenshots/tv-guide.png) |
+
+**Arcade cabinet row · room detail**
+
+[![Arcade cabinet row · room detail](docs/screenshots/arcade-row.png)](docs/screenshots/arcade-row.png)
 
 ## Inside the arcade
 
