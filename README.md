@@ -1,21 +1,31 @@
-# Prismocade
+# PrismoCade
 
-Prismocade is a retro arcade in Prismo City, designed as a module for Prismo Home. Explore a rainy pixel-art room, play original cabinet games, visit a CRT desk and calculator, and settle in at a big rear-projection television.
+PrismoCade is a point-and-click retro arcade set in Prismo City, designed to open inside [Prismo Home](https://github.com/PrismoWerks/Home). Explore a rainy pixel-art arcade, play cabinet games, visit retro computer stations and settle in front of a big rear-projection television.
 
-**Status:** Private development preview. There is no public beta download or installer yet. The Prismo Home integration is being prepared and has not been shipped in the installed Home app.
+**Status:** Private development preview. The arcade and a local Home module bridge are implemented in development. This public repository is the project landing page while the first public beta is prepared.
+
+## Inside the arcade
+
+- Eight original cabinet games, including two-player racing with optional gamepad controls.
+- Interactive CRT computer desks, a calculator station and arcade-inspired desktop toys.
+- An animated listening room with a television, remote control, searchable TV guide and links to external viewing providers.
+- A music listening booth with optional Spotify account and playback-device controls.
+- A local game shelf and personal scores stored separately from the application source.
+
+External media and music features depend on the provider, network access, account permissions and playback availability. No commercial ROMs, television episodes or music files are distributed through this project.
 
 ## Download and install
 
-Check [Releases](https://github.com/PrismoWerks/Prismocade/releases) when the first tested beta is available. This repository's README is a project page, not an installer.
+Follow [Releases](https://github.com/PrismoWerks/Prismocade/releases) for the first tested public beta. There is no public installer or downloadable source preview yet. Setup instructions, supported systems and known limitations will accompany the release.
 
-## What is planned for the beta
+## Prismo Home integration
 
-- An arcade floor with original playable games and retro computer stations.
-- A TV guide and remote for programs available through external providers. Provider playback depends on the source and some videos may reject in-app embedding.
-- A local module connection for [Prismo Home](https://github.com/PrismoWerks/Home).
+PrismoCade is being developed as an optional entertainment module that runs inside the Home desktop window. The public Home release will document compatible module versions and setup when available.
 
-No commercial game ROMs, TV episodes, music videos, personal scores, or private user data are distributed here. The license and contribution terms for a future source release have not been chosen.
+## Help and development
 
-## Help
+Use [Issues](https://github.com/PrismoWerks/Prismocade/issues) for questions and ideas. Personal scores, media libraries and account data stay outside Git. License and contribution terms for a future source release are still being decided.
 
-Use [Issues](https://github.com/PrismoWerks/Prismocade/issues) for questions or bugs. Release notes and setup instructions will accompany the first public beta.
+## More from PrismoWerks
+
+Explore [Home, Together, Kuche and PrismoCade](https://github.com/PrismoWerks) in the PrismoWerks product family.
