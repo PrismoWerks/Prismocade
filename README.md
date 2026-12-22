@@ -52,7 +52,7 @@ This illustrative Home ecosystem preview of Prismocade uses fictional data and s
 
 [![Prismocade in the Home ecosystem preview](docs/screenshots/ecosystem-preview.png)](https://prismowerks.github.io/Home/prismocade.html)
 
-[Explore the product website](https://prismowerks.github.io/Home/prismocade.html) · [Prismo Kids](https://github.com/PrismoWerks/Kids)
+[Explore the product website](https://prismowerks.github.io/Home/prismocade.html) · [Prismo Kids](https://github.com/PrismoWerks/Kids) · [Inventor City prototype](https://prismowerks.github.io/Home/kids.html#inventor-city)
 
 ## More from PrismoWerks
 
