@@ -46,6 +46,14 @@ PrismoCade is being developed as an optional entertainment module that runs insi
 
 Use [Issues](https://github.com/PrismoWerks/Prismocade/issues) for questions and ideas. Personal scores, media libraries and account data stay outside Git. License and contribution terms for a future source release are still being decided.
 
+## Part of the PrismoWerks family
+
+This illustrative Home ecosystem preview of Prismocade uses fictional data and sample controls. The separate product-specific screenshots above remain unchanged.
+
+[![Prismocade in the Home ecosystem preview](docs/screenshots/ecosystem-preview.png)](https://prismowerks.github.io/Home/prismocade.html)
+
+[Explore the product website](https://prismowerks.github.io/Home/prismocade.html) · [Prismo Kids](https://github.com/PrismoWerks/Kids)
+
 ## More from PrismoWerks
 
-Explore [Home, Together, Kuche and PrismoCade](https://github.com/PrismoWerks) in the PrismoWerks product family.
+Explore [Home, Together, Küche, Prismo Kids and Prismocade](https://prismowerks.github.io/Home/) in the PrismoWerks product family.
